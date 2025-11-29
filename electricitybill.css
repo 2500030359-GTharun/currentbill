@@ -1,0 +1,28 @@
+.header{
+    text-align: center;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    color: white;
+}
+
+.container{
+    
+    height: 380px;
+    width: 400px;
+    border-radius: 10px;
+    background-color: rgb(194, 244, 43);
+    padding: 10px;
+    text-align: center;
+    justify-items: center;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 30%;
+    
+}
+
+.th{
+    color: rgb(215, 28, 155);
+}
